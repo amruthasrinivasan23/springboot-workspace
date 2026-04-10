@@ -1,0 +1,21 @@
+<html>
+<head>
+<link href="./style.css" rel="stylesheet">
+</head>
+<body>
+	<div th:insert="menu" />
+	<h3>Product Page</h3>
+	<table>
+		<tr>
+			<th>Id</th>
+			<th>Title</th>
+			<th>Author</th>
+		</tr>
+		<tr th:each="p : ${books}">
+			<td th:text="${p.id}"></td>
+			<td th:text="${p.title}"></td>
+			<td th:text="${p.author}"></td>
+		</tr>
+	</table>
+</body>
+</html>
